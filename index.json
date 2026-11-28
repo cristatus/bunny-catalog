@@ -241,7 +241,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.22.0"
+      "version": "0.23.0"
     },
     "difftastic": {
       "description": "A structural diff that understands syntax",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-11-28T11:17:38Z",
+  "updated": "2026-11-28T19:28:44Z",
   "version": 1
 }
