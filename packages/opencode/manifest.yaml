@@ -1,17 +1,17 @@
 id: opencode
 name: opencode
 description: Open-source coding agent for the terminal, with a provider-agnostic model backend
-version: "2.4.2"
+version: "2.4.3"
 kind: cli
 tags: [ai]
 homepage: https://opencode.ai
 license: MIT
 sources:
     # v2 ships through npm only; GitHub releases carry the 1.x line.
-    - url: "https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.4.2.tgz"
+    - url: "https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.4.3.tgz"
       file: "opencode-{version}.tgz"
-      sha512: "8b1176874ea9f7d2c402b78fd03453a97d888012e428d6e744d36b064d1ae34938f12571de5d18c5c24e1dda2e8e25d69bdecae0b8d65d0edf092d271f0da55c"
-      size: 130092087
+      sha512: "a26aa6c3139a69cc5dc3b86c1d167677b317ea2bd7d22514057dd6c5422b097c1c962156f71727923f3a327f827783cc9dcd400aa30a0dc3892a354420ef0d68"
+      size: 129808065
       update:
         type: json
         url: "https://registry.npmjs.org/@opencode/cli-linux-x64/latest"
