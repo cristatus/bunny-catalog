@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.5.19"
+      "version": "1.5.20"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-11-28T19:28:44Z",
+  "updated": "2026-11-29T11:24:58Z",
   "version": 1
 }
