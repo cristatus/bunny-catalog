@@ -46,7 +46,7 @@
         "diagnostics",
         "java"
       ],
-      "version": "4.3.5"
+      "version": "4.3.6"
     },
     "async-profiler": {
       "description": "Low-overhead sampling profiler for Java using AsyncGetCallTrace and perf_events",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.332"
+      "version": "2.1.333"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -231,7 +231,7 @@
       "tags": [
         "editor"
       ],
-      "version": "3.32.10-1795672801"
+      "version": "3.32.24-1796066448"
     },
     "delta": {
       "description": "Syntax-highlighting pager for git, diff, and grep output",
@@ -422,7 +422,7 @@
         "groovy",
         "language"
       ],
-      "version": "6.0.0"
+      "version": "6.0.1"
     },
     "hyperfine": {
       "description": "A command-line benchmarking tool",
@@ -456,7 +456,7 @@
         "java",
         "scripting"
       ],
-      "version": "0.143.0"
+      "version": "0.144.0"
     },
     "jbr-21": {
       "description": "JetBrains' OpenJDK 21 fork with per-monitor HiDPI scaling and Swing/AWT rendering fixes",
@@ -786,7 +786,7 @@
         "node",
         "runtime"
       ],
-      "version": "24.22.3"
+      "version": "24.23.0"
     },
     "opencode": {
       "description": "Open-source coding agent for the terminal, with a provider-agnostic model backend",
@@ -817,7 +817,7 @@
         "node",
         "package-manager"
       ],
-      "version": "12.23.0"
+      "version": "12.25.1"
     },
     "procs": {
       "description": "A modern replacement for ps",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-11-30T06:12:01Z",
+  "updated": "2026-12-01T05:26:10Z",
   "version": 1
 }

@@ -1,7 +1,7 @@
 id: groovy
 name: Apache Groovy
 description: Dynamic, optionally-typed language for the JVM with Java-like syntax
-version: "6.0.0"
+version: "6.0.1"
 kind: sdk
 tags: [groovy, language]
 homepage: https://groovy.apache.org/
@@ -10,8 +10,8 @@ requires: [jdk]
 sources:
     - url: "https://dlcdn.apache.org/groovy/{version}/distribution/apache-groovy-binary-{version}.zip"
       file: "groovy-{version}.zip"
-      sha256: "54ab1a877f01da2ed16ed43c1ed7a8d6c36b122714c6959712700e89e6efde7c"
-      size: 49076665
+      sha256: "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881"
+      size: 49844178
       update:
         type: html
         url: "https://dlcdn.apache.org/groovy/"

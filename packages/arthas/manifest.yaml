@@ -1,17 +1,17 @@
 id: arthas
 name: Arthas
 description: Interactive diagnostics and troubleshooting tool for live Java applications
-version: "4.3.5"
+version: "4.3.6"
 kind: sdk
 tags: [diagnostics, java]
 homepage: https://arthas.aliyun.com/
 license: Apache-2.0
 requires: [jdk]
 sources:
-    - url: "https://github.com/alibaba/arthas/releases/download/arthas-all-4.3.5/arthas-bin.zip"
+    - url: "https://github.com/alibaba/arthas/releases/download/arthas-all-4.3.6/arthas-bin.zip"
       file: "arthas-{version}.zip"
-      sha256: "f4ea8e4ab4bb20a9925c21780bfb91331e73968eae881fd89b855cccaad21f1c"
-      size: 17150150
+      sha256: "ee587dfa745e2374c6f3d96e21ce14d2b2ba3686141349075291864716f2130c"
+      size: 17208338
       update:
         type: github
         repo: alibaba/arthas
