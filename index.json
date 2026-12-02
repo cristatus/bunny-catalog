@@ -22,7 +22,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.36.0-5596661662220288"
+      "version": "2.37.0-6712985268387840"
     },
     "antigravity-cli": {
       "description": "Google's Antigravity coding agent for the terminal",
@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.5.20"
+      "version": "1.5.21"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.333"
+      "version": "2.1.334"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -358,7 +358,7 @@
       "tags": [
         "cli"
       ],
-      "version": "1.133.0"
+      "version": "1.134.0"
     },
     "google-java-format": {
       "description": "Reformats Java source code to the Google Java Style",
@@ -749,7 +749,7 @@
       "tags": [
         "editor"
       ],
-      "version": "0.12.6"
+      "version": "0.12.7"
     },
     "netbeans": {
       "description": "Open-source IDE for Java and other languages from the Apache Software Foundation",
@@ -969,7 +969,7 @@
       "tags": [
         "cli"
       ],
-      "version": "3.14.1"
+      "version": "3.15.0"
     },
     "spring-boot": {
       "description": "Command-line tool for quickly prototyping with Spring Boot",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-01T05:26:10Z",
+  "updated": "2026-12-02T01:00:16Z",
   "version": 1
 }
