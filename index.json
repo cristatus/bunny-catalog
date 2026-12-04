@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.336"
+      "version": "2.1.337"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-04T14:14:50Z",
+  "updated": "2026-12-04T22:18:13Z",
   "version": 1
 }
