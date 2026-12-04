@@ -22,7 +22,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.37.0-6712985268387840"
+      "version": "2.38.0-4725664708952064"
     },
     "antigravity-cli": {
       "description": "Google's Antigravity coding agent for the terminal",
@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.5.22"
+      "version": "1.5.23"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -70,7 +70,7 @@
       "tags": [
         "cli"
       ],
-      "version": "18.25.1"
+      "version": "18.26.0"
     },
     "bat": {
       "description": "A cat clone with syntax highlighting and Git integration",
@@ -121,7 +121,7 @@
       "tags": [
         "ai"
       ],
-      "version": "26.1123.92249"
+      "version": "26.1123.101703"
     },
     "claude": {
       "description": "Anthropic's coding agent for the terminal",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.335"
+      "version": "2.1.336"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -161,7 +161,7 @@
       "tags": [
         "ai"
       ],
-      "version": "0.173.0"
+      "version": "0.174.0"
     },
     "corretto-11": {
       "description": "Amazon's no-cost, production-ready distribution of OpenJDK 11 LTS",
@@ -338,7 +338,7 @@
       "tags": [
         "cli"
       ],
-      "version": "2.106.0"
+      "version": "2.106.1"
     },
     "github-copilot": {
       "description": "GitHub's desktop app for running Copilot coding agents on local and remote work",
@@ -348,7 +348,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.5.0"
+      "version": "1.6.1"
     },
     "glab": {
       "description": "GitLab's official command-line tool for repos, merge requests, issues, and CI/CD pipelines",
@@ -358,7 +358,7 @@
       "tags": [
         "cli"
       ],
-      "version": "1.134.0"
+      "version": "1.135.0"
     },
     "google-java-format": {
       "description": "Reformats Java source code to the Google Java Style",
@@ -442,7 +442,7 @@
       "tags": [
         "ide"
       ],
-      "version": "2026.3.0.1"
+      "version": "2026.3.1"
     },
     "jbang": {
       "description": "Run Java (and JVM) source files as scripts — no build setup",
@@ -806,7 +806,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.7.0"
+      "version": "1.8.0"
     },
     "pnpm": {
       "description": "Fast, disk-efficient package manager for JavaScript projects",
@@ -817,7 +817,7 @@
         "node",
         "package-manager"
       ],
-      "version": "12.25.1"
+      "version": "12.26.0"
     },
     "procs": {
       "description": "A modern replacement for ps",
@@ -959,7 +959,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.11.0"
+      "version": "0.12.0"
     },
     "shfmt": {
       "description": "Formatter and parser for shell programs",
@@ -1102,7 +1102,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.10.0"
+      "version": "0.11.0"
     },
     "zulu-11": {
       "description": "Azul's free, TCK-tested build of OpenJDK 11 LTS",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-03T01:30:21Z",
+  "updated": "2026-12-04T03:51:39Z",
   "version": 1
 }

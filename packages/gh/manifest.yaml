@@ -1,16 +1,16 @@
 id: gh
 name: GitHub CLI
 description: GitHub's official command-line tool for repos, PRs, issues, and more
-version: "2.106.0"
+version: "2.106.1"
 kind: cli
 tags: [cli]
 homepage: https://github.com/cli/cli
 license: MIT
 sources:
-    - url: "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_amd64.tar.gz"
+    - url: "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_amd64.tar.gz"
       file: "gh-{version}.tar.gz"
-      sha256: "a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033"
-      size: 15101741
+      sha256: "1bbab1a7006c882dcfb729ea48dd592958b0a681b38da26692018f941955266d"
+      size: 15191210
       update:
         type: github
         repo: cli/cli
