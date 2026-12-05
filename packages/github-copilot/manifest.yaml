@@ -1,7 +1,7 @@
 id: github-copilot
 name: GitHub Copilot
 description: GitHub's desktop app for running Copilot coding agents on local and remote work
-version: "1.6.1"
+version: "1.6.2"
 kind: app
 tags: [ai]
 homepage: https://github.com/github/app
@@ -11,9 +11,9 @@ sources:
     # portable off Debian. The AppImage bundles the whole webkit/GTK/gstreamer
     # stack, so take that and unpack it. The github checker reads the sha256
     # digest GitHub publishes for each release asset.
-    - url: "https://github.com/github/app/releases/download/v1.6.1/GitHub-Copilot-linux-x64.AppImage"
+    - url: "https://github.com/github/app/releases/download/v1.6.2/GitHub-Copilot-linux-x64.AppImage"
       file: "github-copilot-{version}.AppImage"
-      sha256: "a9e60b104aee2204dd66a7a7fd4fa752abc0b2a7f605b1abfae22055fbdc0f3e"
+      sha256: "d2af5ace00565ab2af865db93de5cea77c591200ad5c1c810b528dea2703da8a"
       size: 568338936
       update:
         type: github
