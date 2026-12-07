@@ -1,7 +1,7 @@
 id: eclipse
 name: Eclipse IDE for Java Developers
 description: The essential tools for Java developers — IDE, Git, Maven, Gradle, XML Editor
-version: "2026-09"
+version: "2026-12"
 kind: app
 tags: [ide]
 homepage: https://www.eclipse.org/
@@ -10,8 +10,8 @@ requires: [jdk]
 sources:
     - url: "https://download.eclipse.org/technology/epp/downloads/release/{version}/R/eclipse-java-{version}-R-linux-gtk-x86_64.tar.gz"
       file: "eclipse-{version}.tar.gz"
-      sha512: "483af23506520a37e96857dbafc74e36194152b10471c558b1c2a31b34053f5f20af4a5d88509acb7cfa38bd2aff3fa7e6e45159ff827260cdf8838c46bd73a4"
-      size: 379356792
+      sha512: "833558f92cf222b6adcffa3bc521fcad9478db840cbb4e08583a50995c90bef5f99105243b2e416798f6198f7345b1238e93f1d68329995c9c53ca072fb43241"
+      size: 378841366
       update:
         type: html
         url: "https://download.eclipse.org/technology/epp/downloads/release/release.xml"
@@ -21,10 +21,10 @@ sources:
     # formatting out of the box. Tracks gjf releases independently of Eclipse
     # via its own update block; the trailing --add-exports lines in
     # eclipse.ini are gjf's runtime requirement on Java 16+.
-    - url: "https://github.com/google/google-java-format/releases/download/v1.36.1/google-java-format-eclipse-plugin-1.36.1.jar"
+    - url: "https://github.com/google/google-java-format/releases/download/v2.0.0/google-java-format-eclipse-plugin-2.0.0.jar"
       file: "gjf-eclipse-plugin.jar"
-      sha256: "0c1488c754ea18dfe87235d177bc03ae00afebc97c17c56a9be24913288ec292"
-      size: 3033162
+      sha256: "8ec1b12984db76f950a68fcaecaab62269814040f697cd0c5400f628a1387934"
+      size: 3366400
       update:
         type: github
         repo: google/google-java-format
