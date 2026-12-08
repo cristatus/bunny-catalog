@@ -22,7 +22,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.38.0-4725664708952064"
+      "version": "2.39.0-6460267027103744"
     },
     "antigravity-cli": {
       "description": "Google's Antigravity coding agent for the terminal",
@@ -151,7 +151,7 @@
       "tags": [
         "editor"
       ],
-      "version": "1.149.0"
+      "version": "1.149.1"
     },
     "codex": {
       "description": "OpenAI's coding agent for the terminal",
@@ -231,7 +231,7 @@
       "tags": [
         "editor"
       ],
-      "version": "3.33.23-1796366965"
+      "version": "3.33.34-1796684922"
     },
     "delta": {
       "description": "Syntax-highlighting pager for git, diff, and grep output",
@@ -358,7 +358,7 @@
       "tags": [
         "cli"
       ],
-      "version": "1.135.0"
+      "version": "1.136.0"
     },
     "google-java-format": {
       "description": "Reformats Java source code to the Google Java Style",
@@ -1033,7 +1033,7 @@
         "java",
         "server"
       ],
-      "version": "11.0.29"
+      "version": "11.0.30"
     },
     "tomcat-9": {
       "description": "Servlet container implementing the Java EE 8 web specifications, for javax.* applications",
@@ -1048,7 +1048,7 @@
         "java",
         "server"
       ],
-      "version": "9.0.124"
+      "version": "9.0.125"
     },
     "visualvm": {
       "description": "All-in-one Java troubleshooting tool — monitoring, profiling, heap dumps",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-08T06:58:37Z",
+  "updated": "2026-12-08T21:06:17Z",
   "version": 1
 }

@@ -1,7 +1,7 @@
 id: tomcat-9
 name: Apache Tomcat 9
 description: Servlet container implementing the Java EE 8 web specifications, for javax.* applications
-version: "9.0.124"
+version: "9.0.125"
 kind: sdk
 tags: [java, server]
 homepage: https://tomcat.apache.org/
@@ -11,8 +11,8 @@ requires: ["jdk>=8"]
 sources:
     - url: "https://dlcdn.apache.org/tomcat/tomcat-9/v{version}/bin/apache-tomcat-{version}.tar.gz"
       file: "tomcat-{version}.tar.gz"
-      sha512: "925e4fefe25b2ecccd032acd0b4cb1b506455037ed0f8b0e51824bed839c5e92bf5e58982b990d2fdcbc790bcda1a533db7faffb325f8a7baee939fc8ae871c1"
-      size: 13485996
+      sha512: "8ade0e83353f9b96ba3780c03c74f3f077b09602e3c3a2071f8e64214a55434a4374e6457443a9a84d8d8427fa184cd956383c7003aae0562839d7994e785f31"
+      size: 13569408
       update:
         type: html
         url: "https://dlcdn.apache.org/tomcat/tomcat-9/"
