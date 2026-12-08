@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.5.25"
+      "version": "1.5.26"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.337"
+      "version": "2.1.339"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -456,7 +456,7 @@
         "java",
         "scripting"
       ],
-      "version": "0.144.0"
+      "version": "0.145.0"
     },
     "jbr-21": {
       "description": "JetBrains' OpenJDK 21 fork with per-monitor HiDPI scaling and Swing/AWT rendering fixes",
@@ -796,7 +796,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.4.5"
+      "version": "2.4.6"
     },
     "pi": {
       "description": "AI agent toolkit with a coding agent CLI, TUI, and unified LLM API",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-07T18:16:20Z",
+  "updated": "2026-12-08T06:58:37Z",
   "version": 1
 }
