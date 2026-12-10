@@ -1,7 +1,7 @@
 id: gradle
 name: Gradle
 description: Build automation tool with Groovy/Kotlin DSL for Java, Android, and more
-version: "9.9.3"
+version: "9.9.4"
 kind: sdk
 provides: gradle
 tags: [build-tool, java]
@@ -10,10 +10,10 @@ license: Apache-2.0
 requires: ["jdk>=17"]
 toolchains: gradle
 sources:
-    - url: "https://services.gradle.org/distributions/gradle-9.9.3-bin.zip"
+    - url: "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip"
       file: "gradle-{version}.zip"
-      sha256: "4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b"
-      size: 134970743
+      sha256: "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b"
+      size: 135071037
       update:
         type: json
         url: "https://services.gradle.org/versions/current"
