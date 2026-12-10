@@ -1,16 +1,16 @@
 id: neovim
 name: Neovim
 description: Hyperextensible Vim-based text editor
-version: "0.12.7"
+version: "0.13.0"
 kind: app
 tags: [editor]
 homepage: https://neovim.io/
 license: Apache-2.0
 sources:
-    - url: "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.tar.gz"
+    - url: "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-x86_64.tar.gz"
       file: "nvim-{version}.tar.gz"
-      sha256: "bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12"
-      size: 11409691
+      sha256: "c5729f72f4e1928b5a986237f6b9e0751471724734389c3d6110dab857a805a0"
+      size: 11911366
       update:
         type: github
         repo: neovim/neovim

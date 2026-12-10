@@ -1,16 +1,16 @@
 id: code
 name: Visual Studio Code
 description: Code editor from Microsoft
-version: "1.149.1"
+version: "1.150.0"
 kind: app
 tags: [editor]
 homepage: https://code.visualstudio.com/
 license: MIT
 sources:
-    - url: "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/code-stable-x64-1796404558.tar.gz"
+    - url: "https://vscode.download.prss.microsoft.com/dbazure/download/stable/c1c08d4bc39acf595a956a93846b9cd257d466af/code-stable-x64-1796795888.tar.gz"
       file: "code-{version}.tar.gz"
-      sha256: "b1115a7abaa9957095d5df5e835cabd35853ca60b7f142b067b332a0c9c22028"
-      size: 404407839
+      sha256: "eec9b2fef7f202ea964c29f4ad27a0925f5980e4b9932207a6555cd875661105"
+      size: 362813239
       update:
         type: json
         url: "https://update.code.visualstudio.com/api/update/linux-x64/stable/latest"

@@ -1,16 +1,16 @@
 id: quarkus
 name: Quarkus CLI
 description: Command-line tool for creating and managing Quarkus projects
-version: "3.40.2"
+version: "4.0.2"
 kind: sdk
 tags: [framework, java]
 homepage: https://quarkus.io/
 license: Apache-2.0
 requires: [jdk]
 sources:
-    - url: "https://github.com/quarkusio/quarkus/releases/download/3.40.2/quarkus-cli-3.40.2.zip"
+    - url: "https://github.com/quarkusio/quarkus/releases/download/4.0.2/quarkus-cli-4.0.2.zip"
       file: "quarkus-cli-{version}.zip"
-      sha256: "e4b862bb75d4a43bde15cc716f8a50838275ecc9908cf23d2fd916130d230817"
+      sha256: "b63ede2ce352863ddb24c45f563e28557f4670e560cc435af71c46985b6de497"
       update:
         type: github
         repo: quarkusio/quarkus
