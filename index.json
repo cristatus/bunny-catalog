@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.5.28"
+      "version": "1.5.29"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -121,7 +121,7 @@
       "tags": [
         "ai"
       ],
-      "version": "26.1204.51411"
+      "version": "26.1209.21633"
     },
     "claude": {
       "description": "Anthropic's coding agent for the terminal",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.341"
+      "version": "2.1.345"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -141,7 +141,7 @@
       "tags": [
         "ai"
       ],
-      "version": "18.57950.2"
+      "version": "19.9903.1"
     },
     "code": {
       "description": "Code editor from Microsoft",
@@ -161,7 +161,7 @@
       "tags": [
         "ai"
       ],
-      "version": "0.175.0"
+      "version": "0.177.1"
     },
     "corretto-11": {
       "description": "Amazon's no-cost, production-ready distribution of OpenJDK 11 LTS",
@@ -231,7 +231,7 @@
       "tags": [
         "editor"
       ],
-      "version": "3.33.38-1796777339"
+      "version": "3.34.8-1796885323"
     },
     "delta": {
       "description": "Syntax-highlighting pager for git, diff, and grep output",
@@ -338,7 +338,7 @@
       "tags": [
         "cli"
       ],
-      "version": "2.106.1"
+      "version": "2.107.0"
     },
     "github-copilot": {
       "description": "GitHub's desktop app for running Copilot coding agents on local and remote work",
@@ -725,7 +725,7 @@
         "framework",
         "java"
       ],
-      "version": "5.2.8"
+      "version": "5.2.9"
     },
     "mvnd": {
       "description": "Fast Maven build client backed by long-lived daemon processes",
@@ -806,7 +806,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.9.0"
+      "version": "1.9.1"
     },
     "pnpm": {
       "description": "Fast, disk-efficient package manager for JavaScript projects",
@@ -817,7 +817,7 @@
         "node",
         "package-manager"
       ],
-      "version": "12.28.0"
+      "version": "12.29.0"
     },
     "procs": {
       "description": "A modern replacement for ps",
@@ -1165,6 +1165,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-10T17:38:27Z",
+  "updated": "2026-12-11T08:49:58Z",
   "version": 1
 }

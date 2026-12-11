@@ -1,16 +1,16 @@
 id: cursor
 name: Cursor
 description: The AI Code Editor (VS Code fork by Anysphere)
-version: "3.33.38-1796777339"
+version: "3.34.8-1796885323"
 kind: app
 tags: [editor]
 homepage: https://cursor.com/
 license: LicenseRef-Cursor-EULA
 sources:
-    - url: "https://downloads.cursor.com/aptrepo/pool/stable/c/cu/cursor_3.33.38_amd64.deb"
+    - url: "https://downloads.cursor.com/aptrepo/pool/stable/c/cu/cursor_3.34.8_amd64.deb"
       file: "cursor-{version}.deb"
-      sha256: "e033b435e9b7e89fb72bada31112166d2c7236bab5ff000c42ff006b7b828b23"
-      size: 224614404
+      sha256: "0eefcd8183a33e765f4daa460480b71b3124932635990b77eadb3792900d0fc2"
+      size: 191763496
       update:
         type: debian
         root: https://downloads.cursor.com/aptrepo

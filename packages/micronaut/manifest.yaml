@@ -1,16 +1,16 @@
 id: micronaut
 name: Micronaut CLI
 description: The `mn` command-line tool for creating Micronaut applications
-version: "5.2.8"
+version: "5.2.9"
 kind: sdk
 tags: [framework, java]
 homepage: https://micronaut.io/
 license: Apache-2.0
 requires: ["jdk>=25"]
 sources:
-    - url: "https://github.com/micronaut-projects/micronaut-starter/releases/download/v5.2.8/micronaut-cli-5.2.8.zip"
+    - url: "https://github.com/micronaut-projects/micronaut-starter/releases/download/v5.2.9/micronaut-cli-5.2.9.zip"
       file: "micronaut-cli-{version}.zip"
-      sha256: "d98643184db44ddce8a0521310f6c7a6da3a57fd3b20e2453f3b4827db92d49b"
+      sha256: "f3a5417425170ec201336ad95f5483b129d1d6799f8419eba133a19cbb694669"
       update:
         type: github
         repo: micronaut-projects/micronaut-starter
