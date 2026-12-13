@@ -1,25 +1,25 @@
 id: yq
 name: yq
 description: Portable command-line YAML, JSON, XML, CSV, TOML, and properties processor
-version: "4.54.3"
+version: "4.55.1"
 kind: cli
 tags: [cli]
 homepage: https://mikefarah.gitbook.io/yq/
 license: MIT
 sources:
-    - url: "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64"
+    - url: "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64"
       file: "yq-{version}"
-      sha256: "129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973"
-      size: 15499424
+      sha256: "6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9"
+      size: 15515808
       update:
         type: github
         repo: mikefarah/yq
         asset: "^yq_linux_amd64$"
         tag-pattern: "^v([0-9.]+)$"
-    - url: "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_man_page_only.tar.gz"
+    - url: "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_man_page_only.tar.gz"
       file: "yq-man-{version}.tar.gz"
-      sha256: "23f2af15723d51db671a647f17dc386678d9ca85bc314025db466b102d47c1f3"
-      size: 50784
+      sha256: "30b67744bd11f7cdbedb77466700433145b6fc37ed7f6079dd847036d7a61a74"
+      size: 50932
       update:
         type: github
         repo: mikefarah/yq
