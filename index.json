@@ -798,6 +798,16 @@
       ],
       "version": "2.5.1"
     },
+    "opencode-desktop": {
+      "description": "Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend",
+      "kind": "app",
+      "name": "OpenCode Desktop",
+      "path": "packages/opencode-desktop",
+      "tags": [
+        "ai"
+      ],
+      "version": "2.5.1"
+    },
     "pi": {
       "description": "AI agent toolkit with a coding agent CLI, TUI, and unified LLM API",
       "kind": "cli",

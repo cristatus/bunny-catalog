@@ -1,0 +1,50 @@
+id: opencode-desktop
+name: OpenCode Desktop
+description: Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend
+version: "2.5.1"
+kind: app
+tags: [ai]
+homepage: https://opencode.ai
+license: MIT
+sources:
+    - url: "https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-linux-amd64.deb"
+      file: "opencode-desktop-{version}.deb"
+      sha256: "9c0b7bb8da25c628a7dec41779d242b0fc330a6577238e29d382eb636324d3f2"
+      size: 261722760
+      update:
+        type: github
+        repo: anomalyco/opencode
+        asset: "opencode-desktop-linux-amd64\\.deb$"
+prepare:
+    - "ar x opencode-desktop-{version}.deb"
+    - "tar xf data.tar.xz"
+    # Self-contained Electron bundle: move it wholesale so the binary keeps its
+    # sibling resources (chrome-sandbox, *.pak, locales, bundled CLI).
+    - "mv opt/OpenCode/* {pkg}/"
+    - "cp usr/share/icons/hicolor/128x128/apps/ai.opencode.png {pkg}/opencode-desktop.png"
+    # bunny owns updates. The desktop updater is electron-updater, which the
+    # app enables only when resources/app-update.yml exists; removing it
+    # disables the automatic checks and downloads outright.
+    - "rm {pkg}/resources/app-update.yml"
+bin:
+    - {name: opencode-desktop, path: "{app}/ai.opencode"}
+env:
+    # bunny owns updates; stop the bundled CLI from updating itself too.
+    OPENCODE_DISABLE_AUTOUPDATE: "true"
+icons:
+    - {src: "{app}/opencode-desktop.png", name: "opencode-desktop", size: "128x128"}
+desktop:
+    - id: opencode-desktop.desktop
+      name: OpenCode
+      genericName: AI Assistant
+      comment: Open source AI coding agent
+      exec: "opencode-desktop %U"
+      icon: opencode-desktop
+      type: Application
+      startupNotify: true
+      # Matches upstream's .desktop entry and the app id Electron uses for
+      # its Wayland app_id / X11 WM_CLASS.
+      startupWMClass: ai.opencode.desktop
+      categories: [Development]
+      keywords: [AI, Agent, Code, OpenCode, LLM]
+      mimeType: [x-scheme-handler/opencode]
