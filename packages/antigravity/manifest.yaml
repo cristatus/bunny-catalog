@@ -1,7 +1,7 @@
 id: antigravity
 name: Antigravity
 description: Google's agentic desktop app for running coding agents against a local checkout
-version: "2.40.0-5902526466359296"
+version: "2.41.1-6030960702128128"
 kind: app
 tags: [ai]
 homepage: https://antigravity.google
@@ -20,8 +20,8 @@ sources:
     # carries one and `version:` on its own cannot rebuild it.
     - url: "https://storage.googleapis.com/antigravity-public/antigravity-hub/{version}/linux-x64/Antigravity.deb"
       file: "antigravity-{version}.deb"
-      sha512: "732e6f033b6650200f3d00f433746e88abc2642c2cd75b0b9dbf95016a28e1ad07cb39245e6ebba86858979131c0ce6fdbab1bcc16eeaf9c786113e9858a2934"
-      size: 188839720
+      sha512: "956dc42fbfc6831aaa61ee509d7d3c5508431ba635db15e5d9adf88855a2cf3c4450771d101a2381c718e3632dc2d8780773d5dd9959331694f69de36d837851"
+      size: 197684508
       update:
         type: html
         url: "https://antigravity-hub-auto-updater-974169037036.us-central1.run.app/manifest/latest-x64-linux.yml"

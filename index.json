@@ -22,7 +22,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.40.0-5902526466359296"
+      "version": "2.41.1-6030960702128128"
     },
     "antigravity-cli": {
       "description": "Google's Antigravity coding agent for the terminal",
@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.5.30"
+      "version": "1.5.31"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -121,7 +121,7 @@
       "tags": [
         "ai"
       ],
-      "version": "26.1212.21740"
+      "version": "26.1212.32238"
     },
     "claude": {
       "description": "Anthropic's coding agent for the terminal",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.346"
+      "version": "2.1.347"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -151,7 +151,7 @@
       "tags": [
         "editor"
       ],
-      "version": "1.150.0"
+      "version": "1.151.0"
     },
     "codex": {
       "description": "OpenAI's coding agent for the terminal",
@@ -231,7 +231,7 @@
       "tags": [
         "editor"
       ],
-      "version": "3.34.14-1797029231"
+      "version": "3.34.23-1797264405"
     },
     "delta": {
       "description": "Syntax-highlighting pager for git, diff, and grep output",
@@ -348,7 +348,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.7.0"
+      "version": "1.8.0"
     },
     "glab": {
       "description": "GitLab's official command-line tool for repos, merge requests, issues, and CI/CD pipelines",
@@ -358,7 +358,7 @@
       "tags": [
         "cli"
       ],
-      "version": "1.139.0"
+      "version": "1.140.0"
     },
     "google-java-format": {
       "description": "Reformats Java source code to the Google Java Style",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-14T18:24:07Z",
+  "updated": "2026-12-15T15:14:27Z",
   "version": 1
 }
