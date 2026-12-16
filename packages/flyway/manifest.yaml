@@ -1,17 +1,17 @@
 id: flyway
 name: Flyway
 description: Database schema versioning and migration tool
-version: "13.14.0"
+version: "13.15.0"
 kind: sdk
 tags: [database, java]
 homepage: https://flywaydb.org/
 license: Apache-2.0
 requires: [jdk]
 sources:
-    - url: "https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0.tar.gz"
+    - url: "https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.tar.gz"
       file: "flyway-{version}.tar.gz"
-      sha256: "cf68858af625a87efc00a113b80aa6af5a6d8de7f05d7199de3999c2cbd49919"
-      size: 316529954
+      sha256: "6c16eec30fcc9b1f9f18b215d25ef6f8f58e0d1c057eae40d7196933c7480992"
+      size: 316602131
       update:
         type: github
         repo: flyway/flyway

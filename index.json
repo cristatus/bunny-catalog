@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.348"
+      "version": "2.1.349"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -318,7 +318,7 @@
         "database",
         "java"
       ],
-      "version": "13.14.0"
+      "version": "13.15.0"
     },
     "fzf": {
       "description": "A command-line fuzzy finder",
@@ -851,7 +851,7 @@
         "framework",
         "java"
       ],
-      "version": "4.0.2"
+      "version": "4.0.2.1"
     },
     "ripgrep": {
       "description": "Fast recursive grep alternative written in Rust",
@@ -1092,7 +1092,7 @@
       "tags": [
         "editor"
       ],
-      "version": "1.32.0"
+      "version": "1.33.0"
     },
     "zellij": {
       "description": "Terminal workspace and multiplexer with batteries included",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-16T08:19:54Z",
+  "updated": "2026-12-16T19:15:54Z",
   "version": 1
 }
