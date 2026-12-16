@@ -1,7 +1,7 @@
 id: claude
 name: Claude Code
 description: Anthropic's coding agent for the terminal
-version: "2.1.347"
+version: "2.1.348"
 kind: cli
 tags: [ai]
 homepage: https://github.com/anthropics/claude-code
@@ -10,10 +10,10 @@ sources:
     # The glibc build, which is what upstream's own installer picks on a
     # mainstream distro; a -musl variant sits beside it for systems without
     # glibc.
-    - url: "https://github.com/anthropics/claude-code/releases/download/v2.1.347/claude-linux-x64.tar.gz"
+    - url: "https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-x64.tar.gz"
       file: "claude-{version}.tar.gz"
-      sha256: "d80db2dba58bf15b0860b4f003581a3ad7e102e64932140b26be7711c91fd462"
-      size: 156695534
+      sha256: "cbad4fd9a2d657e8af899831a7259fae24016aa88c3c8ccd0f67059c1fcfb42d"
+      size: 157657554
       update:
         type: github
         repo: anthropics/claude-code
