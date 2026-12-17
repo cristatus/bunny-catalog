@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.5.32"
+      "version": "1.6.0"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -121,7 +121,7 @@
       "tags": [
         "ai"
       ],
-      "version": "26.1212.42035"
+      "version": "26.1215.22330"
     },
     "claude": {
       "description": "Anthropic's coding agent for the terminal",
@@ -796,7 +796,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.0"
+      "version": "2.6.2"
     },
     "opencode-desktop": {
       "description": "Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend",
@@ -806,7 +806,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.0"
+      "version": "2.6.1"
     },
     "pi": {
       "description": "AI agent toolkit with a coding agent CLI, TUI, and unified LLM API",
@@ -993,7 +993,7 @@
         "framework",
         "java"
       ],
-      "version": "4.2.0"
+      "version": "4.2.1"
     },
     "starship": {
       "description": "Minimal, fast, customizable prompt for any shell",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-17T09:12:13Z",
+  "updated": "2026-12-17T17:34:39Z",
   "version": 1
 }
