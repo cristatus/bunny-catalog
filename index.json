@@ -22,7 +22,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.41.1-6030960702128128"
+      "version": "2.41.3-4519145484713984"
     },
     "antigravity-cli": {
       "description": "Google's Antigravity coding agent for the terminal",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.351"
+      "version": "2.1.352"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -442,7 +442,7 @@
       "tags": [
         "ide"
       ],
-      "version": "2026.3.1"
+      "version": "2026.3.2"
     },
     "jbang": {
       "description": "Run Java (and JVM) source files as scripts — no build setup",
@@ -796,7 +796,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.2"
+      "version": "2.6.3"
     },
     "opencode-desktop": {
       "description": "Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend",
@@ -806,7 +806,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.1"
+      "version": "2.6.3"
     },
     "pi": {
       "description": "AI agent toolkit with a coding agent CLI, TUI, and unified LLM API",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-17T17:34:39Z",
+  "updated": "2026-12-17T21:44:37Z",
   "version": 1
 }
