@@ -231,7 +231,7 @@
       "tags": [
         "editor"
       ],
-      "version": "3.34.23-1797264405"
+      "version": "3.35.4-1797385830"
     },
     "delta": {
       "description": "Syntax-highlighting pager for git, diff, and grep output",
@@ -796,7 +796,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.5.1"
+      "version": "2.6.0"
     },
     "opencode-desktop": {
       "description": "Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend",
@@ -806,7 +806,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.5.1"
+      "version": "2.6.0"
     },
     "pi": {
       "description": "AI agent toolkit with a coding agent CLI, TUI, and unified LLM API",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-17T01:41:52Z",
+  "updated": "2026-12-17T09:12:13Z",
   "version": 1
 }
