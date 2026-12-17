@@ -18,21 +18,22 @@ sources:
 prepare:
     - "ar x opencode-desktop-{version}.deb"
     - "tar xf data.tar.xz"
-    # Self-contained Electron bundle: move it wholesale so the binary keeps its
-    # sibling resources (chrome-sandbox, *.pak, locales, bundled CLI).
-    - "mv opt/OpenCode/* {pkg}/"
-    - "cp usr/share/icons/hicolor/128x128/apps/ai.opencode.png {pkg}/opencode-desktop.png"
-    # bunny owns updates. The desktop updater is electron-updater, which the
-    # app enables only when resources/app-update.yml exists; removing it
-    # disables the automatic checks and downloads outright.
-    - "rm {pkg}/resources/app-update.yml"
+    # The native app resolves its bundled CLI at <prefix>/share/opencode beside
+    # <prefix>/bin/opencode, so keep that usr layout under {pkg} rather than
+    # flattening the bundle: the deb's /opt/OpenCode entry is only a compat
+    # symlink back to /usr/bin/opencode for upstream's own updater.
+    - "mv usr/bin {pkg}/bin"
+    - "mkdir -p {pkg}/share"
+    - "mv usr/share/opencode {pkg}/share/opencode"
+    - "cp usr/share/icons/hicolor/512x512/apps/opencode.png {pkg}/opencode-desktop.png"
 bin:
-    - {name: opencode-desktop, path: "{app}/ai.opencode"}
+    - {name: opencode-desktop, path: "{app}/bin/opencode"}
 env:
-    # bunny owns updates; stop the bundled CLI from updating itself too.
+    # bunny owns updates; the native desktop app and bundled CLI both honor
+    # this and skip their own updater.
     OPENCODE_DISABLE_AUTOUPDATE: "true"
 icons:
-    - {src: "{app}/opencode-desktop.png", name: "opencode-desktop", size: "128x128"}
+    - {src: "{app}/opencode-desktop.png", name: "opencode-desktop", size: "512x512"}
 desktop:
     - id: opencode-desktop.desktop
       name: OpenCode
