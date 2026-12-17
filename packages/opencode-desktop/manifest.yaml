@@ -33,7 +33,9 @@ env:
 icons:
     - {src: "{app}/opencode-desktop.png", name: "opencode-desktop", size: "512x512"}
 desktop:
-    - id: opencode-desktop.desktop
+    # The desktop id matches the app's Wayland app_id / X11 WM_CLASS so docks
+    # group its window under the entry; upstream ships the same filename.
+    - id: ai.opencode.desktop.desktop
       name: OpenCode
       genericName: AI Assistant
       comment: Open source AI coding agent
@@ -41,8 +43,6 @@ desktop:
       icon: opencode-desktop
       type: Application
       startupNotify: true
-      # Matches upstream's .desktop entry and the app id Electron uses for
-      # its Wayland app_id / X11 WM_CLASS.
       startupWMClass: ai.opencode.desktop
       categories: [Development]
       keywords: [AI, Agent, Code, OpenCode, LLM]
