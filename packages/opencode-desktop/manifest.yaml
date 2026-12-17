@@ -18,16 +18,14 @@ sources:
 prepare:
     - "ar x opencode-desktop-{version}.deb"
     - "tar xf data.tar.xz"
-    # The native app resolves its bundled CLI at <prefix>/share/opencode beside
-    # <prefix>/bin/opencode, so keep that usr layout under {pkg} rather than
-    # flattening the bundle: the deb's /opt/OpenCode entry is only a compat
-    # symlink back to /usr/bin/opencode for upstream's own updater.
-    - "mv usr/bin {pkg}/bin"
-    - "mkdir -p {pkg}/share"
-    - "mv usr/share/opencode {pkg}/share/opencode"
+    # The native app resolves its bundled CLI and version file from its own
+    # directory, so the whole bundle lives flat under {app}.
+    - "mv usr/bin/opencode {pkg}/opencode"
+    - "mv usr/share/opencode/opencode-cli {pkg}/opencode-cli"
+    - "mv usr/share/opencode/opencode-cli.version {pkg}/opencode-cli.version"
     - "cp usr/share/icons/hicolor/512x512/apps/opencode.png {pkg}/opencode-desktop.png"
 bin:
-    - {name: opencode-desktop, path: "{app}/bin/opencode"}
+    - {name: opencode-desktop, path: "{app}/opencode"}
 env:
     # bunny owns updates; the native desktop app and bundled CLI both honor
     # this and skip their own updater.
