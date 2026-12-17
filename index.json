@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.349"
+      "version": "2.1.351"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -241,7 +241,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.23.0"
+      "version": "0.24.0"
     },
     "difftastic": {
       "description": "A structural diff that understands syntax",
@@ -338,7 +338,7 @@
       "tags": [
         "cli"
       ],
-      "version": "2.107.0"
+      "version": "2.108.0"
     },
     "github-copilot": {
       "description": "GitHub's desktop app for running Copilot coding agents on local and remote work",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-16T19:15:54Z",
+  "updated": "2026-12-17T01:41:52Z",
   "version": 1
 }
