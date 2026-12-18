@@ -1,16 +1,16 @@
 id: opencode-desktop
 name: OpenCode Desktop
 description: Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend
-version: "2.6.3"
+version: "2.6.4"
 kind: app
 tags: [ai]
 homepage: https://opencode.ai
 license: MIT
 sources:
-    - url: "https://github.com/anomalyco/opencode/releases/download/v2.6.3/opencode-desktop-linux-amd64.deb"
+    - url: "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-desktop-linux-amd64.deb"
       file: "opencode-desktop-{version}.deb"
-      sha256: "5255e3f090484b53c2ac7ac66acc3c8ae7ebd0542ef6d210e433cf9b75820e40"
-      size: 158088388
+      sha256: "a78c13757363e961c85a11ca5550fae7ded5f4aa62de9b7a8b9ec9a910b2c011"
+      size: 161131556
       update:
         type: github
         repo: anomalyco/opencode

@@ -70,7 +70,7 @@
       "tags": [
         "cli"
       ],
-      "version": "18.28.0"
+      "version": "18.29.0"
     },
     "bat": {
       "description": "A cat clone with syntax highlighting and Git integration",
@@ -796,7 +796,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.3"
+      "version": "2.6.4"
     },
     "opencode-desktop": {
       "description": "Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend",
@@ -806,7 +806,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.3"
+      "version": "2.6.4"
     },
     "pi": {
       "description": "AI agent toolkit with a coding agent CLI, TUI, and unified LLM API",
@@ -827,7 +827,7 @@
         "node",
         "package-manager"
       ],
-      "version": "12.29.0"
+      "version": "12.30.1"
     },
     "procs": {
       "description": "A modern replacement for ps",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-18T03:43:20Z",
+  "updated": "2026-12-18T11:54:54Z",
   "version": 1
 }
