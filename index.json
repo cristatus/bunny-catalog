@@ -121,7 +121,7 @@
       "tags": [
         "ai"
       ],
-      "version": "26.1215.22330"
+      "version": "26.1215.40051"
     },
     "claude": {
       "description": "Anthropic's coding agent for the terminal",
@@ -241,7 +241,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.24.0"
+      "version": "0.25.0"
     },
     "difftastic": {
       "description": "A structural diff that understands syntax",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-18T11:54:54Z",
+  "updated": "2026-12-18T17:17:35Z",
   "version": 1
 }
