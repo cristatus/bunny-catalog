@@ -141,7 +141,7 @@
       "tags": [
         "ai"
       ],
-      "version": "19.28495.1"
+      "version": "19.39161.1"
     },
     "code": {
       "description": "Code editor from Microsoft",
@@ -161,7 +161,7 @@
       "tags": [
         "ai"
       ],
-      "version": "0.178.0"
+      "version": "0.179.0"
     },
     "corretto-11": {
       "description": "Amazon's no-cost, production-ready distribution of OpenJDK 11 LTS",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-17T21:44:37Z",
+  "updated": "2026-12-18T03:43:20Z",
   "version": 1
 }
