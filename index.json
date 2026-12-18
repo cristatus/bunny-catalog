@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.352"
+      "version": "2.1.353"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -231,7 +231,7 @@
       "tags": [
         "editor"
       ],
-      "version": "3.35.4-1797385830"
+      "version": "3.35.11-1797559915"
     },
     "delta": {
       "description": "Syntax-highlighting pager for git, diff, and grep output",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-18T17:17:35Z",
+  "updated": "2026-12-18T21:31:43Z",
   "version": 1
 }
