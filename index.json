@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.6.0"
+      "version": "1.6.1"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -111,7 +111,7 @@
         "bun",
         "runtime"
       ],
-      "version": "1.4.5"
+      "version": "1.5.0"
     },
     "chatgpt": {
       "description": "OpenAI's desktop app for ChatGPT and Codex",
@@ -141,7 +141,7 @@
       "tags": [
         "ai"
       ],
-      "version": "19.39161.1"
+      "version": "19.39161.4"
     },
     "code": {
       "description": "Code editor from Microsoft",
@@ -151,7 +151,7 @@
       "tags": [
         "editor"
       ],
-      "version": "1.151.0"
+      "version": "1.151.1"
     },
     "codex": {
       "description": "OpenAI's coding agent for the terminal",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-18T21:31:43Z",
+  "updated": "2026-12-19T03:39:23Z",
   "version": 1
 }

@@ -1,16 +1,16 @@
 id: bun
 name: Bun
 description: Fast all-in-one JavaScript runtime, bundler, test runner, and package manager
-version: "1.4.5"
+version: "1.5.0"
 kind: sdk
 tags: [bun, runtime]
 homepage: https://bun.sh/
 license: MIT
 sources:
-    - url: "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64.zip"
+    - url: "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64.zip"
       file: "bun-{version}.zip"
-      sha256: "94559b3b528995a49452f9f2404cec74f2efd7d06e0a000a8cd214b02c3666eb"
-      size: 51336055
+      sha256: "a88270d43012c3dd0bf41f1977af753851c383b179c889ae1dba822c43533b8e"
+      size: 79855488
       update:
         type: github
         repo: oven-sh/bun
