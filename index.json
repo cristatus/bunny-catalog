@@ -1003,7 +1003,7 @@
       "tags": [
         "cli"
       ],
-      "version": "1.28.0"
+      "version": "1.28.1"
     },
     "tealdeer": {
       "description": "A very fast implementation of tldr in Rust",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-19T11:25:13Z",
+  "updated": "2026-12-19T20:49:49Z",
   "version": 1
 }

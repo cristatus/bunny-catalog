@@ -1,15 +1,15 @@
 id: starship
 name: starship
 description: Minimal, fast, customizable prompt for any shell
-version: "1.28.0"
+version: "1.28.1"
 kind: cli
 tags: [cli]
 homepage: https://starship.rs/
 license: ISC
 sources:
-    - url: "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz"
-      sha256: "fbb1a6b10f148b0cc7a174601430d0f29b80df2a115f2ab2cfc3b1c744df0e04"
-      size: 4966172
+    - url: "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz"
+      sha256: "e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168"
+      size: 5508383
       update:
         type: github
         repo: starship/starship
