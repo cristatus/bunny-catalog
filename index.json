@@ -588,7 +588,7 @@
       "tags": [
         "cli"
       ],
-      "version": "1.59.0"
+      "version": "1.60.0"
     },
     "kotlin": {
       "description": "The Kotlin command-line compiler (kotlinc) and runner",
@@ -796,7 +796,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.5"
+      "version": "2.6.6"
     },
     "opencode-desktop": {
       "description": "Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend",
@@ -806,7 +806,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.5"
+      "version": "2.6.6"
     },
     "pi": {
       "description": "AI agent toolkit with a coding agent CLI, TUI, and unified LLM API",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-19T23:42:25Z",
+  "updated": "2026-12-20T11:31:42Z",
   "version": 1
 }
