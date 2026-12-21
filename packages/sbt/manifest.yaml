@@ -1,17 +1,17 @@
 id: sbt
 name: sbt
 description: Interactive build tool for Scala and Java projects
-version: "2.1.3"
+version: "2.1.4"
 kind: sdk
 tags: [build-tool, scala]
 homepage: https://www.scala-sbt.org/
 license: Apache-2.0
 requires: ["jdk>=17"]
 sources:
-    - url: "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz"
+    - url: "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz"
       file: "sbt-{version}.tgz"
-      sha256: "92ecf411faa20f338d2a51008abf02af699f1f3d179ff834493f256c9b079e55"
-      size: 45980613
+      sha256: "1b767fcb1627d05eb1ede04f2287b182ba053d17f1b4f768e14c8cc0e2d85405"
+      size: 45978060
       update:
         type: github
         repo: sbt/sbt
