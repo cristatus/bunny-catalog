@@ -1,46 +1,48 @@
 id: antigravity
 name: Antigravity
 description: Google's agentic desktop app for running coding agents against a local checkout
-version: "2.41.3-4519145484713984"
+version: "2.42.0-6194469217894400"
 kind: app
 tags: [ai]
 homepage: https://antigravity.google
 license: LicenseRef-Google-Antigravity-Terms
 sources:
     # The hub app, not the Antigravity IDE, which ships from a separate
-    # edgedl.me.gvt1.com path. The download page advertises only the tarball,
-    # but the .deb sits beside it and is the one carrying the icon and desktop
-    # entry, so unpack that instead.
+    # edgedl.me.gvt1.com path. Google's updater feed now publishes the portable
+    # AppImage; it carries the whole Electron bundle, icon and launcher, so
+    # unpack that instead of relying on a separately packaged .deb.
     #
     # Nothing next to the artifact states a checksum. The feed the app's own
     # updater reads does, for both the version and the digest, so point the
     # checker at that. Its channel name comes from the app: updater.js sets
     # `latest-${process.arch}` and electron-updater appends the OS. The version
-    # pattern reads the build id out of the deb's url line, because the path
-    # carries one and `version:` on its own cannot rebuild it.
-    - url: "https://storage.googleapis.com/antigravity-public/antigravity-hub/{version}/linux-x64/Antigravity.deb"
-      file: "antigravity-{version}.deb"
-      sha512: "4462cbd64620b2286fee2597f7d23a2efc6164e6a9e45ad6170bb598eac3fa7f50e0ab2bf400423c984e8ac4811e0f355a165cc805753dab61410b97ec549edf"
-      size: 197344188
+    # pattern reads the build id out of the AppImage's url line, because the
+    # path carries one and `version:` on its own cannot rebuild it.
+    - url: "https://storage.googleapis.com/antigravity-public/antigravity-hub/{version}/linux-x64/Antigravity.AppImage"
+      file: "antigravity-{version}.AppImage"
+      sha512: "8739e8d808db710fd2273ce84a23a876e077ff7506a07fc1c7f3a14b0787aff121b184e8e17e5eccde34894bb591e1991d31513599a4cf7e1c17700c16b0da46"
+      size: 244057424
       update:
         type: html
         url: "https://antigravity-hub-auto-updater-974169037036.us-central1.run.app/manifest/latest-x64-linux.yml"
-        version-pattern: "antigravity-hub/([0-9]+\\.[0-9]+\\.[0-9]+-[0-9]+)/linux-x64/Antigravity\\.deb"
+        version-pattern: "antigravity-hub/([0-9]+\\.[0-9]+\\.[0-9]+-[0-9]+)/linux-x64/Antigravity\\.AppImage"
         hash-url: "https://antigravity-hub-auto-updater-974169037036.us-central1.run.app/manifest/latest-x64-linux.yml"
-        hash-pattern: "Antigravity\\.deb\\s+sha512: (\\S+)"
+        hash-pattern: "Antigravity\\.AppImage\\s+sha512: (\\S+)"
 prepare:
-    - "ar x antigravity-{version}.deb"
-    - "tar xf data.tar.xz"
-    # Self-contained Electron bundle: move it wholesale so the binary keeps its
-    # sibling resources (*.pak, locales, libs, the bundled language server).
-    - "mv opt/Antigravity/* {pkg}/"
-    - "cp usr/share/icons/hicolor/512x512/apps/antigravity.png {pkg}/antigravity.png"
+    - "chmod +x antigravity-{version}.AppImage"
+    - "./antigravity-{version}.AppImage --appimage-extract"
+    # The extracted AppDir is the complete Electron bundle; keep AppRun so the
+    # launcher sets up its bundled libraries and runtime environment.
+    - "mv squashfs-root/* {pkg}/"
+    - "cp {pkg}/usr/share/icons/hicolor/512x512/apps/antigravity-app.png {pkg}/antigravity.png"
 bin:
-    - {name: antigravity, path: "{app}/antigravity"}
+    - {name: antigravity, path: "{app}/AppRun"}
 icons:
     - {src: "{app}/antigravity.png", name: "antigravity", size: "512x512"}
 desktop:
-    - id: antigravity.desktop
+    # The desktop id and WM class match upstream's AppImage launcher so docks
+    # group its window under the entry.
+    - id: antigravity-app.desktop
       name: Antigravity
       genericName: AI Assistant
       comment: Antigravity - Agentic Desktop Application
@@ -48,7 +50,7 @@ desktop:
       icon: antigravity
       type: Application
       startupNotify: true
-      startupWMClass: Antigravity
+      startupWMClass: antigravity-app
       categories: [Development]
       keywords: [AI, Agent, Antigravity, Gemini, Google, LLM]
       mimeType: [x-scheme-handler/antigravity]
