@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.6.1"
+      "version": "1.6.2"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.354"
+      "version": "2.1.355"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -422,7 +422,7 @@
         "groovy",
         "language"
       ],
-      "version": "6.0.1"
+      "version": "6.0.2"
     },
     "hyperfine": {
       "description": "A command-line benchmarking tool",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-22T02:31:55Z",
+  "updated": "2026-12-22T09:48:01Z",
   "version": 1
 }
