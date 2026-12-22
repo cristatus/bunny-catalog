@@ -1,7 +1,7 @@
 id: chatgpt
 name: ChatGPT
 description: OpenAI's desktop app for ChatGPT and Codex
-version: "26.1215.61830"
+version: "26.1218.42203"
 kind: app
 tags: [ai]
 homepage: https://developers.openai.com/codex/app
@@ -10,10 +10,10 @@ sources:
     # OpenAI's documented download is a floating latest/ blob with no version in
     # the path. The apt repo its postinst registers carries the same builds
     # under versioned, immutable pool paths, so pin against that instead.
-    - url: "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.61830_amd64.deb"
+    - url: "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.42203_amd64.deb"
       file: "chatgpt-{version}.deb"
-      sha256: "0edff850da88f41c8d493f2dd75d4db0c87f967cb7a2a2c52f1b575ff1ecfafc"
-      size: 538236458
+      sha256: "d4dfb21d0a68b8b14f6d31dbe56fdfefc32855fa30a47817bd35ba6b9a530c4b"
+      size: 541006926
       update:
         type: debian
         root: https://persistent.oaistatic.com/codex-app-prod/linux/deb

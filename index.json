@@ -121,7 +121,7 @@
       "tags": [
         "ai"
       ],
-      "version": "26.1215.61830"
+      "version": "26.1218.42203"
     },
     "claude": {
       "description": "Anthropic's coding agent for the terminal",
@@ -358,7 +358,7 @@
       "tags": [
         "cli"
       ],
-      "version": "1.140.0"
+      "version": "1.141.0"
     },
     "google-java-format": {
       "description": "Reformats Java source code to the Google Java Style",
@@ -796,7 +796,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.6"
+      "version": "2.6.7"
     },
     "opencode-desktop": {
       "description": "Desktop app for OpenCode, the open-source coding agent with a provider-agnostic model backend",
@@ -806,7 +806,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.6.6"
+      "version": "2.6.7"
     },
     "pi": {
       "description": "AI agent toolkit with a coding agent CLI, TUI, and unified LLM API",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-22T09:48:01Z",
+  "updated": "2026-12-22T18:40:16Z",
   "version": 1
 }
