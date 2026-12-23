@@ -22,7 +22,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.42.0-6194469217894400"
+      "version": "2.43.0-5263520628080640"
     },
     "antigravity-cli": {
       "description": "Google's Antigravity coding agent for the terminal",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.355"
+      "version": "2.1.356"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -141,7 +141,7 @@
       "tags": [
         "ai"
       ],
-      "version": "19.39161.7"
+      "version": "19.56994.1"
     },
     "code": {
       "description": "Code editor from Microsoft",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-22T18:40:16Z",
+  "updated": "2026-12-23T00:58:42Z",
   "version": 1
 }
