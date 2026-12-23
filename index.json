@@ -231,7 +231,7 @@
       "tags": [
         "editor"
       ],
-      "version": "3.35.19-1797890935"
+      "version": "3.36.4-1797985397"
     },
     "delta": {
       "description": "Syntax-highlighting pager for git, diff, and grep output",
@@ -1102,7 +1102,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.46.1"
+      "version": "0.46.2"
     },
     "zoxide": {
       "description": "A smarter cd that learns your habits",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-23T09:30:03Z",
+  "updated": "2026-12-23T18:36:03Z",
   "version": 1
 }
