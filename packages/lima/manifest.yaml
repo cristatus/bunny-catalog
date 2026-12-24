@@ -1,16 +1,16 @@
 id: lima
 name: Lima
 description: Linux virtual machines with automatic file sharing and port forwarding, for isolated test environments
-version: "2.3.1"
+version: "2.3.2"
 kind: cli
 tags: [cli]
 homepage: https://github.com/lima-vm/lima
 license: Apache-2.0
 sources:
-    - url: "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Linux-x86_64.tar.gz"
+    - url: "https://github.com/lima-vm/lima/releases/download/v2.3.2/lima-2.3.2-Linux-x86_64.tar.gz"
       file: "lima-{version}.tar.gz"
-      sha256: "7689effbf7725295236084c620d8f6c53e3a5a8d262f14c92fd2e19459e51f13"
-      size: 39281750
+      sha256: "3abeb717581deae347d8ef0ae3e27483ece12b21416000774f6865008dafe399"
+      size: 39329070
       update:
         type: github
         repo: lima-vm/lima
