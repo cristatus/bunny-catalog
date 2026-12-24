@@ -22,7 +22,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.43.0-5263520628080640"
+      "version": "2.43.1-4643048328658944"
     },
     "antigravity-cli": {
       "description": "Google's Antigravity coding agent for the terminal",
@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.6.3"
+      "version": "1.6.4"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -131,7 +131,7 @@
       "tags": [
         "ai"
       ],
-      "version": "2.1.357"
+      "version": "2.1.358"
     },
     "claude-desktop": {
       "description": "Anthropic's desktop app for Claude, with Claude Code sessions built in",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-23T18:36:03Z",
+  "updated": "2026-12-24T09:46:33Z",
   "version": 1
 }
