@@ -739,7 +739,7 @@
         "build-tool",
         "java"
       ],
-      "version": "1.0.6"
+      "version": "1.1.0"
     },
     "neovim": {
       "description": "Hyperextensible Vim-based text editor",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-25T01:02:09Z",
+  "updated": "2026-12-25T09:49:28Z",
   "version": 1
 }
