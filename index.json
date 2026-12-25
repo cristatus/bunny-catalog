@@ -612,7 +612,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.68.0"
+      "version": "0.69.0"
     },
     "liberica-11": {
       "description": "Production-ready OpenJDK 11 LTS distribution from BellSoft",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-25T09:49:28Z",
+  "updated": "2026-12-25T18:15:08Z",
   "version": 1
 }
