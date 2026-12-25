@@ -90,7 +90,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.15.0"
+      "version": "0.16.0"
     },
     "broot": {
       "description": "Interactive tree view, fuzzy search, and file navigator",
@@ -141,7 +141,7 @@
       "tags": [
         "ai"
       ],
-      "version": "19.56994.1"
+      "version": "20.3155.1"
     },
     "code": {
       "description": "Code editor from Microsoft",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-24T18:14:14Z",
+  "updated": "2026-12-25T01:02:09Z",
   "version": 1
 }
