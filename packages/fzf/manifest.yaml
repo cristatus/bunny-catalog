@@ -1,16 +1,16 @@
 id: fzf
 name: fzf
 description: A command-line fuzzy finder
-version: "0.76.0"
+version: "0.77.0"
 kind: cli
 tags: [cli]
 homepage: https://github.com/junegunn/fzf
 license: MIT
 sources:
-    - url: "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
+    - url: "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-linux_amd64.tar.gz"
       file: "fzf-{version}.tar.gz"
-      sha256: "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
-      size: 2375954
+      sha256: "20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831"
+      size: 2416843
       update:
         type: github
         repo: junegunn/fzf

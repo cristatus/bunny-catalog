@@ -328,7 +328,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.76.0"
+      "version": "0.77.0"
     },
     "gh": {
       "description": "GitHub's official command-line tool for repos, PRs, issues, and more",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-26T09:21:30Z",
+  "updated": "2026-12-26T17:15:18Z",
   "version": 1
 }
