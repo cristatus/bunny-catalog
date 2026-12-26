@@ -90,7 +90,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.16.0"
+      "version": "0.16.1"
     },
     "broot": {
       "description": "Interactive tree view, fuzzy search, and file navigator",
@@ -816,7 +816,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.11.0"
+      "version": "1.12.0"
     },
     "pnpm": {
       "description": "Fast, disk-efficient package manager for JavaScript projects",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-25T18:15:08Z",
+  "updated": "2026-12-26T00:50:45Z",
   "version": 1
 }

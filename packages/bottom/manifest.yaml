@@ -1,15 +1,15 @@
 id: bottom
 name: bottom
 description: Cross-platform graphical process/system monitor, a top/htop alternative
-version: "0.16.0"
+version: "0.16.1"
 kind: cli
 tags: [cli]
 homepage: https://github.com/ClementTsang/bottom
 license: MIT
 sources:
-    - url: "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-unknown-linux-musl.tar.gz"
-      sha256: "5d4b33f6fc0f21746d8a83f199079874a877b7e00739d5426e6ac575167963de"
-      size: 2280855
+    - url: "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-musl.tar.gz"
+      sha256: "fcb1170a90dd45e267eba4f6c886153439280dba60dbc6f5fdff289d887f2cb1"
+      size: 2280715
       update:
         type: github
         repo: ClementTsang/bottom
