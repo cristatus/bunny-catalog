@@ -231,7 +231,7 @@
       "tags": [
         "editor"
       ],
-      "version": "3.36.19-1798516194"
+      "version": "3.37.9-1798656652"
     },
     "delta": {
       "description": "Syntax-highlighting pager for git, diff, and grep output",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-30T13:34:48Z",
+  "updated": "2026-12-30T23:49:01Z",
   "version": 1
 }
