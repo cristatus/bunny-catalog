@@ -141,7 +141,7 @@
       "tags": [
         "ai"
       ],
-      "version": "20.3155.2"
+      "version": "20.10192.0"
     },
     "code": {
       "description": "Code editor from Microsoft",
@@ -241,7 +241,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.25.0"
+      "version": "0.26.2"
     },
     "difftastic": {
       "description": "A structural diff that understands syntax",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-29T14:27:38Z",
+  "updated": "2026-12-30T04:42:52Z",
   "version": 1
 }

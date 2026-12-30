@@ -1,16 +1,16 @@
 id: delta
 name: delta
 description: Syntax-highlighting pager for git, diff, and grep output
-version: "0.25.0"
+version: "0.26.2"
 kind: cli
 tags: [cli]
 homepage: https://github.com/dandavison/delta
 license: MIT
 sources:
-    - url: "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-musl.tar.gz"
+    - url: "https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-x86_64-unknown-linux-musl.tar.gz"
       file: "delta-{version}.tar.gz"
-      sha256: "40a419159a6edcc8f8e23cdb68c7cbc6bb3648410e3d0261f680894ce57e9960"
-      size: 8627386
+      sha256: "1f7d1d415cf26e880161d6dd5ae622d88e5c9d58a70878e35fb2a66014c3a202"
+      size: 9000018
       update:
         type: github
         repo: dandavison/delta
