@@ -32,7 +32,7 @@
       "tags": [
         "ai"
       ],
-      "version": "1.6.5"
+      "version": "1.6.6"
     },
     "arthas": {
       "description": "Interactive diagnostics and troubleshooting tool for live Java applications",
@@ -70,7 +70,7 @@
       "tags": [
         "cli"
       ],
-      "version": "18.29.0"
+      "version": "18.30.0"
     },
     "bat": {
       "description": "A cat clone with syntax highlighting and Git integration",
@@ -141,7 +141,7 @@
       "tags": [
         "ai"
       ],
-      "version": "20.10192.0"
+      "version": "20.10192.1"
     },
     "code": {
       "description": "Code editor from Microsoft",
@@ -241,7 +241,7 @@
       "tags": [
         "cli"
       ],
-      "version": "0.26.2"
+      "version": "0.26.3"
     },
     "difftastic": {
       "description": "A structural diff that understands syntax",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-30T04:42:52Z",
+  "updated": "2026-12-30T13:34:48Z",
   "version": 1
 }
