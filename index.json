@@ -70,7 +70,7 @@
       "tags": [
         "cli"
       ],
-      "version": "18.30.0"
+      "version": "18.30.1"
     },
     "bat": {
       "description": "A cat clone with syntax highlighting and Git integration",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-31T04:47:54Z",
+  "updated": "2026-12-31T13:49:38Z",
   "version": 1
 }
