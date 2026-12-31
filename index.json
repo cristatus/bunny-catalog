@@ -100,7 +100,7 @@
       "tags": [
         "cli"
       ],
-      "version": "1.63.0"
+      "version": "1.64.0"
     },
     "bun": {
       "description": "Fast all-in-one JavaScript runtime, bundler, test runner, and package manager",
@@ -141,7 +141,7 @@
       "tags": [
         "ai"
       ],
-      "version": "20.10192.1"
+      "version": "20.12914.0"
     },
     "code": {
       "description": "Code editor from Microsoft",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2026-12-31T13:49:38Z",
+  "updated": "2026-12-31T21:10:35Z",
   "version": 1
 }
