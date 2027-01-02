@@ -121,7 +121,7 @@
       "tags": [
         "ai"
       ],
-      "version": "26.1218.102019"
+      "version": "26.1218.151242"
     },
     "claude": {
       "description": "Anthropic's coding agent for the terminal",
@@ -1175,6 +1175,6 @@
       "version": "8.0.514+1"
     }
   },
-  "updated": "2027-01-01T21:33:21Z",
+  "updated": "2027-01-02T04:37:35Z",
   "version": 1
 }
